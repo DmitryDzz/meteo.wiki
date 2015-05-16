@@ -1,3 +1,3 @@
 Welcome to the meteo wiki!
 
-Some ideas.
+Some future [ideas](Ideas).
